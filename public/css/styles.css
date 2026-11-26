@@ -162,7 +162,7 @@ input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px
 }
 
 /* =========================================================
-   Happy Yummy — shop pages
+   Happy Tummy — shop pages
    ========================================================= */
 .container-wide { max-width: 1080px; }
 .topbar { flex-wrap: wrap; gap: 10px 16px; }

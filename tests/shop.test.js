@@ -1,4 +1,4 @@
-// Happy Yummy shop tests: menu, cart, checkout, orders, kitchen.
+// Happy Tummy shop tests: menu, cart, checkout, orders, kitchen.
 process.env.NODE_ENV = 'test';
 process.env.ADMIN_EMAILS = 'chef@example.com';
 
@@ -65,7 +65,7 @@ test('home redirects to the menu, which shows the brand and dishes', async () =>
   assert.strictEqual(home.headers.location, '/menu');
   const res = await request(app).get('/menu');
   assert.strictEqual(res.status, 200);
-  assert.match(res.text, /Happy Yummy/);
+  assert.match(res.text, /Happy Tummy/);
   assert.match(res.text, /Chicken 65/);
   assert.match(res.text, /Double ka Meetha/);
   assert.match(res.text, /₹220/);

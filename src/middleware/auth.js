@@ -29,7 +29,7 @@ function requireAdmin(req, res, next) {
   if (res.locals.isAdmin) return next();
   return res.status(403).render('error', {
     title: 'Kitchen only',
-    message: 'This page is only for the Happy Yummy kitchen team.',
+    message: 'This page is only for the Happy Tummy kitchen team.',
   });
 }
 

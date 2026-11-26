@@ -1,4 +1,4 @@
-// Happy Yummy menu and shop settings.
+// Happy Tummy menu and shop settings.
 // Edit names, prices and descriptions here — prices are in rupees.
 // To add a photo later, put it in public/images/ and set image: '/images/your-file.jpg'.
 // Admins can also add dishes and photos from the Menu page (stored by src/models/dishStore.js).

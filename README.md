@@ -1,4 +1,4 @@
-# Happy Yummy 😋: Home Kitchen Ordering
+# Happy Tummy 😋: Home Kitchen Ordering
 
 A home-kitchen food ordering app: customers browse non-veg starters and sweets, add them to a cart and pre-order for
 evening delivery or pickup. The cook manages orders from a Kitchen page. Includes secure registration and login.

@@ -1,5 +1,5 @@
 {
-  "name": "happy-yummy",
+  "name": "happy-tummy",
   "version": "1.0.0",
   "description": "Registration and login web app with Express, bcrypt and sessions",
   "main": "src/server.js",
